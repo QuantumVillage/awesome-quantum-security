@@ -44,8 +44,6 @@ How do quantum computers 'break cryptography'? This section's resources help to 
 
 Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Go look over at [awesome post quantum](https://github.com/veorq/awesome-post-quantum/).
 
-- [quantakrypto/pqc-tools](https://github.com/quantakrypto/pqc-tools) - Open-source scanner and CycloneDX CBOM generator that finds quantum-vulnerable cryptography in code and guides NIST PQC (ML-KEM/ML-DSA/SLH-DSA) migration. Ships a CLI, an MCP server, and a GitHub Action.
-
 ## Threats To Quantum Technologies
 
 Whilst the threats from quantum technologies are growing and get the most airtime, there are many threats _to_ quantum technologies (devices, algorithms, protocols, etc.) that need to be highlighted.
