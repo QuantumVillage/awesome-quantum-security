@@ -42,7 +42,7 @@ How do quantum computers 'break cryptography'? This section's resources help to 
 
 ### PQC
 
-Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Go look over at [awesome post quantum](https://github.com/veorq/awesome-post-quantum/).
+Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Go look over at [awesome post quantum](https://github.com/veorq/awesome-post-quantum/).
 
 - [PQMesh](https://github.com/nazeeh111/PQMesh) - Mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread.
 
