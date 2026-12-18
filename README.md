@@ -42,7 +42,9 @@ How do quantum computers 'break cryptography'? This section's resources help to 
 
 ### PQC
 
-Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Go look over at [awesome post quantum](https://github.com/veorq/awesome-post-quantum/).
+Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Post-Quantum Cryptography is the current proposal set for 'quantum safe' cryptographic primitives and protocols. As it happens, there's a existing awesome list fo this! Go look over at [awesome post quantum](https://github.com/veorq/awesome-post-quantum/).
+
+- [PQMesh](https://github.com/nazeeh111/PQMesh) - Mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread.
 
 ## Threats To Quantum Technologies
 
@@ -67,6 +69,7 @@ Whilst the threats from quantum technologies are growing and get the most airtim
 ### Threat Modelling Quantum Technologies
 
 - [Quantum Threat Modelling](https://quantumvillage.substack.com/p/quantum-threat-modelling) - 2024-06 - An overview for the approach to Quantum threat Modelling from Quantum Village, 2024.
+- [Quantum-Proof-of-Presence](https://github.com/nazeeh111/Quantum-Proof-of-Presence) - Streaming Bell-test quantum position verification with independent checking of stopped evidence.
 - [Classical Hardware Exploits Made Quantum](https://www.youtube.com/watch?v=Da146UQ9TRE) - Quantum Village, DEF CON 31 - An overview from Dr. Jamie Friel about possible attacks to QPUs, and a lively discussion of their possible mitigations. 
 
 ### QKD Attacks
